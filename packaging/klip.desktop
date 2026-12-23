@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Klip
+GenericName=Clipboard Sync
+Comment=Sinkronisasi clipboard Android dan Linux
+Exec=klip-desktop
+Icon=klip
+Terminal=false
+Categories=Utility;Network;
+StartupNotify=true

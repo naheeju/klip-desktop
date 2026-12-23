@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Klip</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">K</div>
+      <div class="brand-copy"><h1>Klip</h1><p>Clipboard, nyambung terus.</p></div>
+      <div class="live-state"><span class="live-dot"></span><span id="server-label">Menghubungkan</span></div>
+    </header>
+
+    <section class="section-heading">
+      <div><p class="eyebrow">PERANGKAT</p><h2>HP kamu</h2></div>
+      <button id="show-qr" class="button button-primary" type="button">＋ Sambungkan HP</button>
+    </section>
+    <section id="devices" class="device-list" aria-live="polite">
+      <div class="empty-card"><div class="empty-icon">⌁</div><strong>Belum ada perangkat</strong><p>Sambungkan HP untuk mulai salin teks dan gambar dua arah.</p></div>
+    </section>
+
+    <section id="pairing-panel" class="pairing-panel" hidden>
+      <div class="pairing-copy"><p class="eyebrow">PAIRING</p><h2>Sambungin HP kamu ke laptop</h2><p>Scan kode QR ini lewat aplikasi Klip di HP. Cukup sekali aja.</p></div>
+      <div class="qr-frame"><img id="pairing-qr" alt="Kode QR untuk menyambungkan HP"><div><strong id="pairing-countdown">03:00</strong><span>Berlaku selama 3 menit</span></div></div>
+      <button id="cancel-pairing" class="button button-quiet" type="button">Batal</button>
+    </section>
+
+    <section class="history-section">
+      <div class="section-heading compact"><div><p class="eyebrow">CLIPBOARD</p><h2>Riwayat salinan</h2></div><span id="history-count" class="count-label">0 item</span></div>
+      <nav class="filters" aria-label="Filter riwayat">
+        <button class="filter active" data-filter="" type="button">Semua</button>
+        <button class="filter" data-filter="text" type="button">Teks</button>
+        <button class="filter" data-filter="image" type="button">Gambar</button>
+      </nav>
+      <div id="history" class="history-list" aria-live="polite"><div class="history-empty">Belum ada yang disalin. Apa pun yang kamu salin akan muncul di sini.</div></div>
+    </section>
+
+    <section class="settings-card">
+      <div class="settings-icon">↗</div>
+      <div class="settings-copy"><strong>Jalan pas login</strong><p>Klip otomatis aktif saat kamu masuk ke desktop.</p></div>
+      <label class="switch"><input id="autostart" type="checkbox"><span class="switch-track"></span></label>
+    </section>
+    <footer>Disinkronkan langsung di jaringan lokal · Tanpa cloud</footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

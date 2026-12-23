@@ -1,0 +1,32 @@
+name: klip
+arch: amd64
+platform: linux
+version: ${VERSION}
+section: utils
+priority: optional
+maintainer: Klip contributors
+description: |
+  Sinkronisasi clipboard dua arah antara perangkat Android dan desktop Linux.
+  Berjalan di jaringan lokal dengan TLS dan pairing melalui kode QR.
+homepage: https://github.com/naheeju/klip-desktop
+license: PolyForm-Noncommercial-1.0.0
+depends:
+  - libgtk-4-1
+  - libwebkitgtk-6.0-4
+contents:
+  - src: ./dist/klip
+    dst: /usr/bin/klip
+    file_info:
+      mode: 0755
+  - src: ./dist/klip-desktop
+    dst: /usr/bin/klip-desktop
+    file_info:
+      mode: 0755
+  - src: ./packaging/klip.desktop
+    dst: /usr/share/applications/klip.desktop
+    file_info:
+      mode: 0644
+  - src: ./packaging/icons/klip.png
+    dst: /usr/share/icons/hicolor/256x256/apps/klip.png
+    file_info:
+      mode: 0644

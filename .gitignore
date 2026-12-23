@@ -1,0 +1,32 @@
+# Build artifacts
+/klip
+/klip.zip
+/dist/
+/build/
+*.deb
+*.rpm
+*.tar.gz
+
+# Go test artifacts
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Internal working notes, kept local
+ROADMAP.md
